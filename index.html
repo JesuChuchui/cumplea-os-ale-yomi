@@ -1,1 +1,345 @@
 <hi><Github pages test</hi>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz cumpleaños, Ale Yomi 🌙</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #fff8fb;
+  background:
+    linear-gradient(rgba(19,12,39,.48), rgba(27,13,43,.78)),
+    url("fondo-ale-yomi.png") center center / cover fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 14px;
+}
+
+.card {
+  width: min(100%, 720px);
+  padding: 35px 28px;
+  text-align: center;
+  border: 1px solid rgba(255,220,240,.4);
+  border-radius: 28px;
+  background: rgba(48,26,62,.73);
+  box-shadow: 0 15px 60px rgba(0,0,0,.4);
+  backdrop-filter: blur(9px);
+}
+
+.moon {
+  font-size: 65px;
+  filter: drop-shadow(0 0 20px #ffe5ae);
+  animation: glow 4s infinite alternate;
+}
+
+@keyframes glow {
+  to { filter: drop-shadow(0 0 32px #ffcae2); }
+}
+
+.small-title {
+  color: #f6c9e0;
+  letter-spacing: 3px;
+  font: 11px Arial, sans-serif;
+  text-transform: uppercase;
+  margin-top: 12px;
+}
+
+h1 {
+  color: #ffe0ed;
+  font-size: clamp(32px, 7vw, 49px);
+  font-weight: normal;
+  margin: 12px 0;
+  text-shadow: 0 0 20px #ed9bc9;
+}
+
+.subtitle {
+  color: #f9e8f1;
+  line-height: 1.7;
+  font-size: 17px;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.flowers {
+  margin: 23px 0;
+  font-size: 34px;
+  letter-spacing: 7px;
+  animation: appear 2s ease both;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid rgba(255,224,240,.7);
+  border-radius: 30px;
+  padding: 13px 23px;
+  margin: 7px;
+  color: #fff8fc;
+  background: linear-gradient(120deg, #b65e91, #825b9d);
+  font-size: 15px;
+  transition: .25s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px #e9a6ce;
+}
+
+button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+#carta {
+  display: none;
+  text-align: left;
+  margin-top: 25px;
+  padding: 23px;
+  border-radius: 19px;
+  background: rgba(255,240,249,.11);
+  border: 1px solid rgba(255,220,240,.23);
+  line-height: 1.85;
+  animation: appear 1s ease both;
+}
+
+#carta.visible { display: block; }
+
+#carta p { margin: 0 0 15px; }
+
+.firma {
+  text-align: right;
+  color: #ffd9ec;
+  margin-top: 20px !important;
+}
+
+.music-info {
+  font: 12px Arial, sans-serif;
+  color: #e8cadd;
+  margin-top: 12px;
+}
+
+footer {
+  color: #e9cfe0;
+  font: 12px Arial, sans-serif;
+  margin-top: 27px;
+}
+
+@media(max-width:480px) {
+  .card { padding: 27px 18px; }
+  #carta { padding: 18px; }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+<main class="card">
+
+  <div class="moon">🌙</div>
+
+  <div class="small-title">
+    Una pequeña sorpresa desde Trujillo
+  </div>
+
+  <h1>Feliz cumpleaños,<br>Ale Yomi ♡</h1>
+
+  <p class="subtitle">
+    Que esta noche esté llena de pequeñas luces,
+    flores bonitas y motivos para sonreír.
+    Hoy celebramos tus 25 añitos.
+  </p>
+
+  <div class="flowers">
+    🌷 🌹 🌻 🌸 🌷
+  </div>
+
+  <button onclick="abrirCarta()">
+    Abrir tu dedicatoria ♡
+  </button>
+
+  <button id="musicButton" onclick="toggleMusic()">
+    ♫ Escuchar música
+  </button>
+
+  <p class="music-info">
+    Una melodía tranquila, creada especialmente para esta sorpresa.
+  </p>
+
+  <section id="carta">
+
+    <p>¡Feliz cumpleaños, mi querida Ale Yomi! ❤️</p>
+
+    <p>
+      Hoy es un día muy especial porque celebramos que hace
+      25 años llegó al mundo una mujercita que, sin imaginarlo,
+      terminaría formando parte de una historia muy bonita en mi vida.
+    </p>
+
+    <p>
+      Espero que este nuevo año te traiga tranquilidad, salud,
+      nuevas oportunidades y muchas razones para sonreír.
+      Sé que estás comenzando una etapa diferente en Ilo,
+      con cambios, nuevas experiencias y quizá algunas incertidumbres.
+      Deseo de corazón que encuentres tu lugar, que puedas cumplir
+      tus metas y que nunca pierdas esa curiosidad tan bonita
+      que tienes por descubrir cosas nuevas.
+    </p>
+
+    <p>
+      Gracias por compartir conmigo tus días, tus ocurrencias,
+      tus canciones, tus historias y hasta esos pequeños detalles
+      cotidianos que a veces terminan sacándome una sonrisa.
+    </p>
+
+    <p>
+      No sé qué nos deparará el futuro, pero me alegra muchísimo
+      haber coincidido contigo y poder seguir conociéndote.
+    </p>
+
+    <p>
+      Disfruta mucho tu día, glotoncita. Come algo rico,
+      recibe muchos abrazos de tu mami Ofelia y no te olvides
+      de tomar agüita. Que este nuevo año de vida esté lleno
+      de momentos bonitos.
+    </p>
+
+    <p>
+      Te quiero muchísimo, Ale Yomi.
+      Feliz cumpleaños. Un besito enorme de parte de Jesu y Patito. 😘
+    </p>
+
+    <p class="firma">
+      Con mucho cariño,<br>
+      Jesu 🐥
+    </p>
+
+  </section>
+
+  <footer>
+    Hecho con cariño, desde Trujillo hasta Ilo.
+  </footer>
+
+</main>
+
+<script>
+function abrirCarta() {
+  const carta = document.getElementById("carta");
+  carta.classList.add("visible");
+  carta.scrollIntoView({behavior: "smooth", block: "nearest"});
+}
+
+// Música instrumental original mediante Web Audio API.
+let contexto = null;
+let volumen = null;
+let intervalo = null;
+let reproduciendo = false;
+let paso = 0;
+
+const acordes = [
+  [261.63, 329.63, 392.00, 493.88],
+  [220.00, 261.63, 329.63, 392.00],
+  [174.61, 220.00, 261.63, 329.63],
+  [196.00, 246.94, 293.66, 392.00]
+];
+
+const melodia = [
+  523.25, 587.33, 659.25, 587.33,
+  523.25, 493.88, 440.00, 493.88,
+  523.25, 659.25, 587.33, 523.25,
+  440.00, 493.88, 523.25, 392.00
+];
+
+function tocarNota(frecuencia, duracion, intensidad) {
+  if (!contexto || !volumen) return;
+
+  const ahora = contexto.currentTime;
+  const osc = contexto.createOscillator();
+  const ganancia = contexto.createGain();
+
+  osc.type = "sine";
+  osc.frequency.value = frecuencia;
+
+  ganancia.gain.setValueAtTime(0.0001, ahora);
+  ganancia.gain.exponentialRampToValueAtTime(
+    intensidad, ahora + 0.15
+  );
+  ganancia.gain.exponentialRampToValueAtTime(
+    0.0001, ahora + duracion
+  );
+
+  osc.connect(ganancia);
+  ganancia.connect(volumen);
+
+  osc.start(ahora);
+  osc.stop(ahora + duracion + 0.1);
+}
+
+function compas() {
+  if (!reproduciendo) return;
+
+  const acorde = acordes[Math.floor(paso / 4) % acordes.length];
+
+  acorde.forEach((nota, i) => {
+    tocarNota(nota, 3.4, i === 0 ? 0.045 : 0.025);
+  });
+
+  const notaMelodica = melodia[paso % melodia.length];
+  tocarNota(notaMelodica, 1.8, 0.055);
+
+  paso++;
+}
+
+async function toggleMusic() {
+  const boton = document.getElementById("musicButton");
+
+  if (!contexto) {
+    const AudioContext = window.AudioContext ||
+                         window.webkitAudioContext;
+
+    if (!AudioContext) {
+      boton.textContent = "Tu navegador no admite audio";
+      return;
+    }
+
+    contexto = new AudioContext();
+    volumen = contexto.createGain();
+    volumen.gain.value = 0.8;
+    volumen.connect(contexto.destination);
+  }
+
+  if (reproduciendo) {
+    reproduciendo = false;
+    clearInterval(intervalo);
+    await contexto.suspend();
+    boton.textContent = "♫ Escuchar música";
+  } else {
+    await contexto.resume();
+    reproduciendo = true;
+    compas();
+    intervalo = setInterval(compas, 2200);
+    boton.textContent = "♫ Pausar música";
+  }
+}
+</script>
+
+</body>
+</html>
+
